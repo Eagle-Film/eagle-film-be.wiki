@@ -1,6 +1,7 @@
-# API 가이드
+## [API Guide](https://github.com/Eagle-Film/eagle-film-be/wiki/API-Guide)
 
-# API 목록
+## API 목록
+---
 - User
   - register
   - login
