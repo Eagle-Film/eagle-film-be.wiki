@@ -48,3 +48,13 @@ HTTP Status Code가 2xx 이외의 경우는 아래 형식의 JSON으로 반환�
 | 500 | INTERNAL_SERVER_ERROR | internal server error |
 | 503 | SERVICE_UNAVAILABLE | service unavailable |
 | 400 | INVALID_PARAMETER | invalid parameter[ : detail] |
+
+# Authorization
+
+Bearer 형식의 인증 타입을 사용한다.
+
+```
+Authorization: Bearer {token}
+```
+
+기본적으로 Access Token을 사용하나, Token 만료 시 Request Token을 사용한 Refresh가 요구된다.
