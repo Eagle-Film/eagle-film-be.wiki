@@ -1,0 +1,22 @@
+이미지
+
+### Resource Representation
+```
+{
+  "imageId": String,
+  "requestId": String,
+  "userId" : String,
+  "imageUrl": String,
+  "createYmdt": Datetime
+}
+```
+
+| Property | Type | Description | Note |
+|---------------|------------------------------------|-----------------------------------------------------|----------|
+| imageId | String | 요청 ID | |
+| requestId | String | 요청 ID | |
+| userId | String | 사용자 ID | |
+| imageUrl | String | 이미지 링크 | |
+| createYmdt | Datetime(Long_timeMillis) | 이미지 생성 일시 | |
+
+### Methods
