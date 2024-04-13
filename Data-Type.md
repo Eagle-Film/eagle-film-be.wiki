@@ -1,3 +1,10 @@
+## OAuth 제공자 (OAuthProvider)
+| Value | Description | Note |
+| --- | --- | --- |
+| KAKAO | [Kakao OAuth](https://developers.kakao.com/docs/latest/ko/kakaologin/rest-api) | |
+| NAVER | [Naver OAuth](https://developers.naver.com/docs/login/api/api.md) | |
+| GOOGLE | [Google OAuth](https://developers.google.com/identity/protocols/oauth2?hl=ko) | |
+
 ## 이미지 요청 상태 (RequestStatus)
 | Value | Description | Note |
 | --- | --- | --- |
