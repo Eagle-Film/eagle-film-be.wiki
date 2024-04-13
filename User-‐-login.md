@@ -50,5 +50,5 @@ POST http://[host]/v1/user/login
 |---|---|---|
 | 400 | NOT_SUPPORTED_PROVIDER | 지원하지 않는 OAuth Provider |
 | 400 | INVALID_CODE | 잘못된 Code |
-| 401 | INVALID_TOKEN | 잘못된 Refresh Token |
+| 401 | INVALID_REFRESH_TOKEN | 잘못된 Refresh Token |
 
