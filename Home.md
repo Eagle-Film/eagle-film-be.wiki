@@ -10,9 +10,9 @@
   - delete
   - get
   - check
-- Photo
-  - get (original)
-  - get (processed)
+- [Photo](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-Resource)
+  - create
+  - get
 - Noti
   - create
   - delete
