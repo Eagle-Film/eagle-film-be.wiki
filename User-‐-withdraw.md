@@ -10,7 +10,7 @@ DELETE https://[host]/v1/user
 ```
 
 #### Request Header
-[Authorize Header]()
+[Authorize Header](https://github.com/Eagle-Film/eagle-film-be/wiki/Authorization-Token-Resource)
 
 ## Response
 ### Success
