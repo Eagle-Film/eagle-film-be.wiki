@@ -4,7 +4,7 @@
 - [User](https://github.com/Eagle-Film/eagle-film-be/wiki/User-Resource)
   - [login](https://github.com/Eagle-Film/eagle-film-be/wiki/User-%E2%80%90-login)
   - [info](https://github.com/Eagle-Film/eagle-film-be/wiki/User-%E2%80%90-info)
-  - [withdraw]((https://github.com/Eagle-Film/eagle-film-be/wiki/User-%E2%80%90-withdraw)
+  - [withdraw](https://github.com/Eagle-Film/eagle-film-be/wiki/User-%E2%80%90-withdraw)
 - [Photo Request](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-Request-Resource)
   - create
   - delete
