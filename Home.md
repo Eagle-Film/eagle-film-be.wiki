@@ -20,4 +20,4 @@
   - create
   - access
 - Appendix
-  - data type
+  - [data type](https://github.com/Eagle-Film/eagle-film-be/wiki/Data-Type)
