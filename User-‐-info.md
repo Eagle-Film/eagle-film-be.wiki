@@ -3,7 +3,7 @@
 ## Request
 #### Request URL
 ```
-GET https://[host]/v1/user/info
+GET https://[host]/v1/user
 ```
 
 #### Request Header
