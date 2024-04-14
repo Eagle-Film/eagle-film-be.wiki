@@ -12,7 +12,7 @@ POST http://[host]/v1/photo/request
 
 ## Response
 ### Success
-##### Status 200
+##### Status 201
 [Photo Upload Request](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-Resource#resource-representation-photo-upload-request)
 
 ### Error
