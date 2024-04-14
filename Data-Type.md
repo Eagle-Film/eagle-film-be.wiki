@@ -13,3 +13,9 @@
 | ERROR | 이미지 처리 과정에서 에러 발생 | |
 | COMPLETED | 이미지 처리 완료 | |
 
+## 이미지 상태 (ImageStatus)
+| Value | Description | Note |
+| --- | --- | --- |
+| NOT_UPLOADED | 이미지 메타데이터는 생성되었으나, 실제 이미지가 업로드 되지 않은 경우 | |
+| UPLOADED | 업로드 된 이미지 | |
+| PROCESSED | 처리가 된 이미지 | |
