@@ -68,7 +68,7 @@ Authorization: Bearer {token}
 2. 실제 이미지 업로드 (https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-%E2%80%90-upload)
 
 - 이미지 업로드 요청
-  - 일반적인 API와 동일한 방식으로 업로드 진행한다.
+  - 일반적인 API와 동일한 방식으로 업로드 요청을 진행한다.
 - 실제 이미지 업로드
   - 다음과 같은 형식의 Request Header를 추가해야 한다.
 ```
