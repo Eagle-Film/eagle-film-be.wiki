@@ -3,7 +3,7 @@
 ## Request
 #### Request URL
 ```
-POST http://[host]/v1/photo/{imageNo}
+GET http://[host]/v1/photo/{imageNo}
 ```
 
 ## Response
