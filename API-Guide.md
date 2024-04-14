@@ -74,3 +74,17 @@ Authorization: Bearer {token}
 ```
 Content-Type: multipart/form-data; boundary="$boundary”
 ```
+
+자세한 사항은 하단의 Request Example을 참고하라.
+```
+POST /v1/photo/100
+Host: ...
+Authorization: Bearer ...
+Content-Length: 223
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+----WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="Filedata"; filename="xxx.jpg"
+Content-Type: image/jpeg
+(data)
+----WebKitFormBoundary7MA4YWxkTrZu0gW--
+```
