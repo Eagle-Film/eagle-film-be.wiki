@@ -7,10 +7,10 @@
   - [withdraw](https://github.com/Eagle-Film/eagle-film-be/wiki/User-%E2%80%90-withdraw)
 - [Photo Request](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-Request-Resource)
   - [create](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-Request-%E2%80%90-create)
-  - delete
-  - list
-  - get
-  - check
+  - [delete](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-Request-%E2%80%90-delete)
+  - [list](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-Request-%E2%80%90-list)
+  - [get](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-Request-%E2%80%90-get)
+  - [check](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-Request-%E2%80%90-check)
 - [Photo](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-Resource)
   - [create](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-%E2%80%90-create)
   - [upload](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-%E2%80%90-upload)
