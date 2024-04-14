@@ -16,7 +16,7 @@
   - [upload](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-%E2%80%90-upload)
   - [get](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-%E2%80%90-get)
 - Noti
-  - create
+  - [create](https://github.com/Eagle-Film/eagle-film-be/wiki/Noti-%E2%80%90-create)
   - delete
 - Link
   - create
