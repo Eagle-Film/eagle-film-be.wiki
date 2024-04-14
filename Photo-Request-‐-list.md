@@ -30,9 +30,7 @@ GET https://[host]/v1/photo-request
 
 | Name | Type | Description |
 | --- | --- | --- |
-| items[] | List<PhotoRequest> | 이미지 처리 요청 목록 |
+| items[] | List<[PhotoRequest](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-Request-Resource)> | 이미지 처리 요청 목록 |
 | nextPageToken | String | 다음 페이지 Token |
-
-[User](https://github.com/Eagle-Film/eagle-film-be/wiki/User-Resource)
 
 ### Error
