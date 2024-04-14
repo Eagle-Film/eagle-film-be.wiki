@@ -10,12 +10,6 @@
 POST http://[host]/v1/photo/request
 ```
 
-#### Request Body
-| Name | Type | Mandatory | Description |
-| -------------- | ----- | -------- | -------------------------------- |
-| loginType | LoginType | Y | 로그인 타입 |
-| payload | Payload (하단 참고) | Y | 로그인 요청 관련 정보 |
-
 ## Response
 ### Success
 ##### Status 201
