@@ -22,19 +22,3 @@
 | createYmdt | Datetime(Long_timeMillis) | 이미지 생성 일시 | |
 
 ### Methods
-
-
----
-이미지 업로드 요청
-
-### Resource Representation (Photo Upload Request)
-
-```
-{
-  "imageId": String
-}
-```
-
-| Property | Type | Description | Note |
-|---------------|------------------------------------|-----------------------------------------------------|----------|
-| imageId | String | 이미지 ID | |
