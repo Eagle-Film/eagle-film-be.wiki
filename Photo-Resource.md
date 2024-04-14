@@ -7,7 +7,8 @@
   "requestId": String,
   "userId" : String,
   "imageUrl": String,
-  "imageType": ImageType
+  "imageType": ImageType,
+  "uploadType": ImageUploadType,
   "createYmdt": Datetime
 }
 ```
@@ -19,6 +20,7 @@
 | userId | String | 사용자 ID | |
 | imageUrl | String | 이미지 링크 | |
 | imageType | ImageType | 이미지 타입 | |
+| uploadType | ImageUploadType | 이미지 업로드 타입 | |
 | createYmdt | Datetime(Long_timeMillis) | 이미지 생성 일시 | |
 
 ### Methods
