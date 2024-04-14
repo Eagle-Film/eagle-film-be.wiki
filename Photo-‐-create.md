@@ -19,7 +19,16 @@ POST http://[host]/v1/photo/request
 ## Response
 ### Success
 ##### Status 201
-[Photo Upload Request](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-Resource#resource-representation-photo-upload-request)
+
+```
+{
+  "imageId": String
+}
+```
+
+| Property | Type | Description | Note |
+|---------------|------------------------------------|-----------------------------------------------------|----------|
+| imageId | String | 이미지 ID | |
 
 ### Error
 | HTTP Status | Code | Description |
