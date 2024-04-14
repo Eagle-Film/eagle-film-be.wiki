@@ -5,7 +5,7 @@
 ## Request
 #### Request URL
 ```
-POST http://[host]/v1/photo
+POST http://[host]/v1/photo/{ImageId}
 ```
 
 ## Response
