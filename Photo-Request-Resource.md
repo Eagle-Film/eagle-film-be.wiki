@@ -10,7 +10,7 @@
   "requestStatus": RequestStatus,
   "createYmdt": Datetime,
   "updateYmdt": Datetime,
-  "originalImagePath": String
+  "originalImages": List[Photo]
 }
 ```
 
@@ -21,6 +21,6 @@
 | requestStatus | [RequestStatus](https://github.com/Eagle-Film/eagle-film-be/wiki/Data-Type#%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%9A%94%EC%B2%AD-%EC%83%81%ED%83%9C-requeststatus) | 요청 상태 | |
 | createYmdt | Datetime(Long_timeMillis) | 요청 생성 일시 | |
 | updateYmdt | Datetime(Long_timeMillis) | 요청 정보 변경 일시 | 현재는 RequestStatus 변경 이외에, updateStatus 미 변경 |
-| originalImagePath | String | 요청 이미지 링크 | |
+| originalImages | List[[Photo](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-Resource)] | 이미지 목록 | |
 
 ### Methods
