@@ -11,7 +11,8 @@
   - get
   - check
 - [Photo](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-Resource)
-  - create
+  - [create](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-%E2%80%90-create)
+  - upload
   - get
 - Noti
   - create
