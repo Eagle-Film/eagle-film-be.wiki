@@ -7,7 +7,7 @@
 ## Request
 #### Request URL
 ```
-GET http://[host]/v1/photo/request
+POST http://[host]/v1/photo/request
 ```
 
 ## Response
