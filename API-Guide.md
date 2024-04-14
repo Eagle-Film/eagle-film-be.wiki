@@ -1,5 +1,5 @@
 # Request
-이미지 업로드 요청을 제외한 요청은 JSON 응답만 지원한다. 즉, 모든 요청은 Request Header에 아래의 내용을 필요로 한다.
+모든 요청은 JSON 응답만 지원한다. 즉, 모든 요청은 Request Header에 아래의 내용을 필요로 한다.
 ```
 Accept : application/json
 ```
@@ -58,3 +58,19 @@ Authorization: Bearer {token}
 ```
 
 기본적으로 Access Token을 사용하나, Token 만료 시 Request Token을 사용한 Refresh가 요구된다.
+
+
+# Image Upload
+
+이미지는 다음과 같은 방식으로 업로드가 이루어진다.
+
+1. 이미지 업로드 요청 (https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-%E2%80%90-create)
+2. 실제 이미지 업로드 (https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-%E2%80%90-upload)
+
+- 이미지 업로드 요청
+  - 일반적인 API와 동일한 방식으로 업로드 진행한다.
+- 실제 이미지 업로드
+  - 다음과 같은 형식의 Request Header를 추가해야 한다.
+```
+Content-Type: multipart/form-data; boundary="$boundary”
+```
