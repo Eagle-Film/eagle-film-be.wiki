@@ -13,7 +13,7 @@ POST http://[host]/v1/photo-request
 #### Request Body
 | Name | Type | Mandatory | Description |
 | -------------- | ----- | -------- | -------------------------------- |
-| imageList | List[String] | Y | Reference 이미지의 목록 |
+| imageList | List[String] | Y | Reference 이미지의 목록 (Photo의 id 목록) |
 | imageProcessType | ImageProcessType | Y | 이미지 처리 타입 |
 
 ## Response
