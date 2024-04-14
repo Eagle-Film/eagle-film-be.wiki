@@ -1,5 +1,5 @@
 # Request
-모든 요청은 JSON 응답만 지원한다. 즉, 모든 요청은 Request Header에 아래의 내용을 필요로 한다.
+이미지 업로드 요청을 제외한 요청은 JSON 응답만 지원한다. 즉, 모든 요청은 Request Header에 아래의 내용을 필요로 한다.
 ```
 Accept : application/json
 ```
