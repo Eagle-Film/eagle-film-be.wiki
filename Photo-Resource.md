@@ -1,6 +1,6 @@
 이미지
 
-### Resource Representation
+### Resource Representation (Photo)
 ```
 {
   "imageId": String,
@@ -26,6 +26,8 @@
 
 ---
 이미지 업로드 요청
+
+### Resource Representation (Photo Upload Request)
 
 ```
 {
