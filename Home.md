@@ -8,6 +8,7 @@
 - [Photo Request](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-Request-Resource)
   - [create](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-Request-%E2%80%90-create)
   - delete
+  - list
   - get
   - check
 - [Photo](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-Resource)
