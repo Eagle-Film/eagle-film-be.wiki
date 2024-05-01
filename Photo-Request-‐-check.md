@@ -34,4 +34,4 @@ GET https://[host]/v1/photo-request/check/{requestId} (특정 요청에 대한 �
 | HTTP Status | Code | Description |
 |---|---|---|
 | 403 | NO_PERMISSION | 해당 요청에 접근할 수 없는 경우 |
-| 404 | REQUEST_NOT_FOUND | 요청이 존재하지 않는 경우 |
+| 404 | NOT_EXIST_REQUEST | 요청이 존재하지 않는 경우 |
