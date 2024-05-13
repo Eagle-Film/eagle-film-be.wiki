@@ -31,4 +31,4 @@ GET http://[host]/v1/gen/checkidle
 ### Error
 | HTTP Status | Code | Description |
 |---|---|---|
-| 500 | NOT_AVAILABLE | 지원하지 않는 OAuth Provider |
+| 500 | NOT_AVAILABLE | 기타 오류. 높은 확률로 서버 인스턴스 종료. |
