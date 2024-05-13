@@ -21,5 +21,9 @@
 - Link
   - create
   - access
+- [GenImage](https://github.com/Eagle-Film/eagle-film-be/wiki/GenImage)
+  - checkIdle
+  - infer
+  - finish
 - Appendix
   - [data type](https://github.com/Eagle-Film/eagle-film-be/wiki/Data-Type)
