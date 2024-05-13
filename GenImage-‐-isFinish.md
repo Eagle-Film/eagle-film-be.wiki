@@ -2,9 +2,12 @@
 <img width="300" alt="image" src="https://github.com/Eagle-Film/eagle-film-be/assets/30044929/6e330c4b-af0e-404b-a409-b2e2cda03d31">
 
 
-현재 GPU가 **State2**, 혹은 **State3**이다
-* State2 : isFinish의 반환값이 False이고, 아직 infer 라우터의 요청이 처리 중
-* State3 : isFinish의 반환값이 True이고, infer 라우터의 요청이 마무리되어, 사진 반환을 대기 중
+현재 GPU가 **State2**이다. isFinish의 반환값이 True이면, **State3**로 전환한다.
+isFinish의 반환값이 False이면, 아직 infer 라우터의 요청이 처리 중이다.
+isFinish의 반환값이 True이면, 생성된 이미지를 반환받는다.
+
+
+
 
 GPU 서버당 GPU 1대를 가정한다.
 
