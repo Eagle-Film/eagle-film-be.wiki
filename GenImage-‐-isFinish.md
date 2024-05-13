@@ -3,8 +3,8 @@
 
 
 현재 GPU가 **State2**이다. isFinish의 반환값이 True이면, **State3**로 전환한다.
-isFinish의 반환값이 False이면, 아직 infer 라우터의 요청이 처리 중이다.
-isFinish의 반환값이 True이면, 생성된 이미지를 반환받는다.
+* isFinish의 반환값이 False이면, 아직 infer 라우터의 요청이 처리 중이다.
+* isFinish의 반환값이 True이면, 생성된 이미지를 반환받는다.
 
 
 
