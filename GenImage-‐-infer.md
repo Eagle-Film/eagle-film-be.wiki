@@ -24,7 +24,7 @@ POST http://[host]/v1/gen/infer
 ```
 {
   "images": [Base64_encoded_image.png],
-  "gender": Bool,
+  "gender": int1,
 }
 ```
 
