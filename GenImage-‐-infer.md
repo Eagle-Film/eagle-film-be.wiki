@@ -24,8 +24,12 @@ POST http://[host]/v1/gen/infer
 ```
 {
   "images": [Base64_encoded_image.png],
+  "gender": Bool,
 }
 ```
+
+gender: 0 - 남
+gender: 1 - 여
 
 
 ### Error
