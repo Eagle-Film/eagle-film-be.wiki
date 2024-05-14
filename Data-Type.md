@@ -19,3 +19,9 @@
 | NOT_UPLOADED | 이미지 메타데이터는 생성되었으나, 실제 이미지가 업로드 되지 않은 경우 | |
 | UPLOADED | 업로드 된 이미지 | |
 | PROCESSED | 처리가 된 이미지 | |
+
+## 이미지 처리 타입 (ImageProcessType)
+| Value | Descrpition | Note |
+| --- | --- | --- |
+| MALE | 남성 | |
+| FEMALE | 여성 | |
