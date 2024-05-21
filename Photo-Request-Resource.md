@@ -25,6 +25,6 @@
 | createYmdt | Datetime(Long_timeMillis) | 요청 생성 일시 | |
 | updateYmdt | Datetime(Long_timeMillis) | 요청 정보 변경 일시 | 현재는 RequestStatus 변경 이외에, updateStatus 미 변경 |
 | originalImages | List[[Photo](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-Resource)] | 이미지 목록 | |
-| resultImage | [Photo](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-Resource) | 완료 이미지 (단, requestStatus = FINISHED 인 경우에만 값이 입력 됨. |
+| resultImage | [Photo](https://github.com/Eagle-Film/eagle-film-be/wiki/Photo-Resource) | 완료 이미지 (단, requestStatus = COMPLETED 인 경우에만 값이 입력 됨. |
 
 ### Methods
