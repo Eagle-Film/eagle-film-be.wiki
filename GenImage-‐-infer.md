@@ -25,11 +25,14 @@ POST http://[host]/v1/gen/infer
 {
   "images": [Base64_encoded_image.png],
   "gender": int1,
+  "reqid": str
 }
 ```
 
 gender: 0 - 남
 gender: 1 - 여
+
+reqid: request ID (eg. "6655de7092800855756e3166")
 
 
 ### Error
