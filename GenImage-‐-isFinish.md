@@ -15,9 +15,10 @@ GPU 서버당 GPU 1대를 가정한다.
 ## Request
 #### Request URL
 ```
-GET http://[host]/v1/gen/isfinish
+GET http://[host]/v1/gen/isfinish?reqid=<request_id>
 ```
 
+eg. requestId: 6655de7092800855756e3166
 
 ## Response
 ### Success
